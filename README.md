@@ -2,7 +2,7 @@
 
 Data Analyst / Data Scientist focused on processing data and building solutions from it.
 
-- 🌐 Portofolio: https://mirCode19.github.io
+- 🌐 Portofolio: https://mircode19.github.io
 - 💼 LinkedIn: https://linkedin.com/in/ilhamrasyid-ds
 - ✉️ Email: muhammad.ilham4k@gmail.com
 
