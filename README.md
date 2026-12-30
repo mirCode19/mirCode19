@@ -6,5 +6,5 @@ Data Analyst / Data Scientist focused on processing data and building solutions 
 - 💼 LinkedIn: https://linkedin.com/in/ilhamrasyid-ds
 - ✉️ Email: muhammad.ilham4k@gmail.com
 
-## Fokus Saat Ini
-Memperdalam topik Data Science dan terbuka untuk kolaborasi proyek maupun peluang kerja.
+## Current Focus
+Deepening my knowledge of Data Science and open to project collaborations as well as job opportunities.
